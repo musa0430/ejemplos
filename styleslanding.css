@@ -1,0 +1,50 @@
+body {
+            font-family: Arial;
+    }
+    .hero {
+            background-color: #4a90e2;
+            color: white;
+            text-align: center;
+            padding: 80px 20px;
+    }
+
+    .hero h1 {
+            font-size: 40px;
+    }
+
+    .hero p {
+            font-size: 18px;
+    }
+
+    .hero button {
+            padding: 10px 20px;
+            border: none;
+            background-color: white;
+            color: #4a90e2;
+            font-size: 18px;
+            cursor: pointer;
+            border-radius: 5px;
+    }
+    .servicios {
+            padding: 40px 20px;
+            text-align: center;
+    }
+    .caja-servicios {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            margin-top: 20px;
+    }
+    .servicio {
+            border: 1px solid #ccc;
+            padding: 20px;
+            width: 200px;
+            border-radius: 10px;
+    }
+footer {
+            background-color: #222;
+            color: white;
+            text-align: center;
+            padding: 15px;
+            margin-top:auto;
+}
